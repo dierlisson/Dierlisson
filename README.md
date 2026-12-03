@@ -1,191 +1,34 @@
-# Olá, eu sou Dierlisson Justiniano 👋
+# Dierlisson Santos Justiniano
 
-### Desenvolvedor Android | Kotlin | Jetpack Compose | XML | MVVM | REST APIs
+**Desenvolvedor Android | Kotlin, Jetpack Compose e desenvolvimento de produtos**
 
-📍 Espírito Santo, Brasil
-🌎 Disponível para oportunidades remotas no Brasil
-🎯 Em busca de uma oportunidade como Desenvolvedor Android Júnior
+São Mateus, Espírito Santo, Brasil · Aberto a oportunidades no Brasil e no exterior
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dierlisson_Justiniano-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/dierlissonjustiniano/)
-[![Email](https://img.shields.io/badge/Email-dierlisson1%40gmail.com-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:dierlisson1@gmail.com)
+[English](./README.en.md) · [Site profissional](https://www.dsjdev.com.br/) · [LinkedIn](https://www.linkedin.com/in/dierlissonjustiniano/)
 
----
+Desenvolvo aplicativos Android nativos, com foco em arquitetura de software, persistência local e testes. Meu principal projeto é o Custeria, que desenvolvi da definição do problema à publicação e sigo mantendo.
 
-## 👨‍💻 Sobre mim
+## Custeria — produto publicado na Google Play
 
-Desenvolvo aplicativos Android nativos utilizando **Kotlin**, **Jetpack Compose** e **XML Layouts**, aplicando arquiteturas e padrões como **MVVM**, **Clean Architecture** e **Repository Pattern**.
+Criei o Custeria para ajudar confeiteiros, produtores artesanais e pequenos negócios de alimentação a calcular custos, definir preços de venda e acompanhar a rentabilidade. Idealizei, desenvolvi, testei e publiquei o aplicativo como único desenvolvedor.
 
-Meus projetos incluem integração com APIs REST, persistência local com Room, gerenciamento de estados com StateFlow e LiveData, programação assíncrona com Coroutines, navegação, tratamento de erros e testes automatizados.
+Modelei a precificação por unidade e por quilograma, com conversão de medidas e modos Simples e Completo. Organizei o teste fechado, recrutei testadores externos e usei o feedback para ajustar a experiência antes do lançamento. O Custeria é um produto proprietário, com código-fonte mantido em repositório privado.
 
-Sou graduando em Tecnologia em Sistemas para Internet pelo IFES e possuo experiência profissional em liderança, transformação digital, organização de processos e resolução de problemas em ambientes de alta responsabilidade.
+[Google Play](https://play.google.com/store/apps/details?id=com.dsjdev.custeria) · [Site do Custeria](https://custeria.dsjdev.com.br/) · [Estudo de caso](./docs/custeria.md)
 
----
+## Projetos de portfólio Android
 
-## 🚀 Projetos Android em destaque
+| Projeto | O que o código demonstra |
+| --- | --- |
+| [TechEvents](https://github.com/dierlisson/TechEvents) | App de eventos com Kotlin, XML e MVVM. Integra Room e Retrofit para recuperar dados locais em caso de falha de rede. Inclui testes de repositório, ViewModel e API simulada. |
+| [Pokédex App](https://github.com/dierlisson/PokedexApp) | Catálogo que integra a PokéAPI usando Compose, Hilt, Retrofit e Room. Inclui fallback local, testes unitários e testes de interface. |
+| [FinancApp](https://github.com/dierlisson/FinancApp) | Controle financeiro pessoal offline com Compose, Room e StateFlow. O painel reage a alterações nas transações e apresenta relatórios por categoria. |
+| [KanbanTaskApp](https://github.com/dierlisson/KanbanTaskApp) | Quadro Kanban com Compose, StateFlow e operações via API REST. Inclui testes de ViewModel e da interface do quadro. |
 
-### 📅 [TechEvents](https://github.com/dierlisson/TechEvents)
+[Desafios Android da Escola Nova Era Tech](https://github.com/dierlisson/Desafios-ENET) reúne exercícios de formação.
 
-Aplicativo para descoberta e gerenciamento de eventos de tecnologia, desenvolvido com Kotlin, XML e arquitetura MVVM.
+## Como trabalho
 
-**Destaques técnicos:**
+Uso IA para explorar requisitos, comparar alternativas de arquitetura, investigar bugs e apoiar a revisão de código, os testes e a documentação. Eu reviso as sugestões, valido o comportamento e assumo a responsabilidade pelo que integro e mantenho.
 
-* MVVM e Repository Pattern
-* XML Layouts e DataBinding
-* Room Database e funcionamento offline
-* Retrofit, OkHttp e API mock em Node.js
-* Paginação, busca com debounce e filtros
-* CRUD completo e favoritos
-* Testes com JUnit, Mockito e MockWebServer
-
----
-
-### 🔴 [Pokédex App](https://github.com/dierlisson/PokedexApp)
-
-Pokédex Android com interface em Jetpack Compose, consumo da PokéAPI e suporte offline.
-
-**Destaques técnicos:**
-
-* Jetpack Compose e Material Design 3
-* Clean Architecture e MVVM
-* Hilt para injeção de dependências
-* Retrofit, OkHttp e Coil
-* Room Database e fallback offline
-* Coroutines, Flow e StateFlow
-* Testes unitários, testes de UI e JaCoCo
-
----
-
-### 💰 [FinancApp](https://github.com/dierlisson/FinancApp)
-
-Aplicativo de controle financeiro pessoal com funcionamento offline e interface construída com Jetpack Compose.
-
-**Destaques técnicos:**
-
-* Jetpack Compose e Material Design 3
-* Clean Architecture e MVVM
-* Room Database
-* Coroutines e StateFlow
-* CRUD de receitas e despesas
-* Dashboard, filtros, relatórios e exportação JSON
-
----
-
-### 📋 [KanbanTaskApp](https://github.com/dierlisson/KanbanTaskApp)
-
-Aplicativo para gerenciamento de tarefas em formato Kanban, integrado a uma API REST.
-
-**Destaques técnicos:**
-
-* Jetpack Compose
-* MVVM, Coroutines e StateFlow
-* Retrofit e Gson
-* HorizontalPager e ModalBottomSheet
-* Testes unitários com JUnit e MockK
-* Testes de interface com Compose UI Testing
-
----
-
-### ✅ [TaskListApp com API](https://github.com/dierlisson/TaskListApp-wAPI)
-
-Aplicativo Android de gerenciamento de tarefas integrado a uma API REST desenvolvida em Node.js.
-
-**Destaques técnicos:**
-
-* Kotlin e XML Layouts
-* MVVM, Retrofit e Coroutines
-* CRUD completo
-* Validações e tratamento de erros
-* Integração entre aplicativo Android e backend
-
-**Backend:** [quicklistapp-api](https://github.com/dierlisson/quicklistapp-api)
-
----
-
-### 🎬 [MoView](https://github.com/dierlisson/MoView)
-
-Aplicativo de catálogo de filmes integrado à API do TMDB.
-
-**Destaques técnicos:**
-
-* Kotlin, XML Layouts e ViewBinding
-* MVVM, ViewModel e LiveData
-* Retrofit e Glide
-* Navigation Component
-* RecyclerView
-* Proteção da API Key com `local.properties` e `BuildConfig`
-
----
-
-## 📱 Outros projetos
-
-* [APIritivo](https://github.com/dierlisson/APIritivoApp) — catálogo de receitas com Compose, Hilt, Retrofit e StateFlow.
-* [Rick & Morty Hub](https://github.com/dierlisson/RickMortyHubApp) — catálogo com paginação, busca, filtros e favoritos offline.
-* [AurumSky](https://github.com/dierlisson/aurum-sky-weather) — aplicativo de clima com Compose, Retrofit, MVVM e testes.
-* [MonitorGastos](https://github.com/dierlisson/MonitorGastos) — controle financeiro com Compose, gráficos, filtros e conversão de moedas.
-
----
-
-## 🛠️ Competências técnicas
-
-### Android
-
-* Kotlin
-* Android SDK
-* Jetpack Compose
-* XML Layouts
-* Material Design
-* ViewBinding e DataBinding
-* Navigation Component e Navigation Compose
-
-### Arquitetura e gerenciamento de estado
-
-* MVVM
-* Clean Architecture
-* Repository Pattern
-* StateFlow, Flow e LiveData
-* Sealed Classes e estados de interface
-
-### Dados e integração
-
-* Retrofit
-* OkHttp
-* Gson e JSON
-* Room Database
-* SQLite
-* APIs REST
-* Coroutines
-
-### Testes e qualidade
-
-* JUnit
-* MockK e Mockito
-* MockWebServer
-* Compose UI Testing
-* Espresso
-* JaCoCo
-* Git e GitHub
-
----
-
-## 💡 Diferenciais profissionais
-
-Antes de concentrar minha carreira no desenvolvimento Android, adquiri experiência em liderança de equipes multidisciplinares, planejamento, transformação digital e melhoria de processos.
-
-Essa trajetória fortaleceu competências importantes para equipes de tecnologia:
-
-* Comunicação clara
-* Organização e responsabilidade
-* Pensamento analítico
-* Resolução de problemas
-* Trabalho em equipe
-* Aprendizado rápido
-* Cumprimento de prazos
-
----
-
-## 📚 Atualmente
-
-* Aprimorando conhecimentos em arquitetura Android e testes
-* Desenvolvendo projetos de portfólio com Kotlin
-* Estudando inglês para comunicação profissional
-* Buscando oportunidades como Desenvolvedor Android Júnior
+Sou tecnólogo em Sistemas para Internet pelo Ifes, com conclusão em agosto de 2026, e curso Tecnologia em Análise e Desenvolvimento de Sistemas, com conclusão prevista para dezembro de 2027. Também sou bacharel em Direito e técnico em Eletrotécnica. Minha trajetória em gestão inclui liderança de equipes, planejamento, melhoria de processos e transformação digital.
