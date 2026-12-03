@@ -1,34 +1,58 @@
-# Dierlisson Santos Justiniano
+# Olá, eu sou Dierlisson Santos Justiniano 👋
 
 **Desenvolvedor Android | Kotlin, Jetpack Compose e desenvolvimento de produtos**
 
-São Mateus, Espírito Santo, Brasil · Aberto a oportunidades no Brasil e no exterior
+📍 São Mateus, Espírito Santo, Brasil · Aberto a oportunidades no Brasil e no exterior
 
-[English](./README.en.md) · [Site profissional](https://www.dsjdev.com.br/) · [LinkedIn](https://www.linkedin.com/in/dierlissonjustiniano/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dierlisson_Justiniano-0A66C2?style=flat-square)](https://www.linkedin.com/in/dierlissonjustiniano/) [![Site profissional](https://img.shields.io/badge/Portf%C3%B3lio-dsjdev.com.br-334155?style=flat-square)](https://www.dsjdev.com.br/) · [Read in English](./README.en.md)
 
-Desenvolvo aplicativos Android nativos, com foco em arquitetura de software, persistência local e testes. Meu principal projeto é o Custeria, que desenvolvi da definição do problema à publicação e sigo mantendo.
+## 👨‍💻 Sobre mim
 
-## Custeria — produto publicado na Google Play
+Desenvolvo aplicativos Android nativos em Kotlin, com foco em arquitetura de software, persistência local e testes. Meu principal projeto é o **Custeria**, que levei da definição do problema à Google Play e sigo mantendo.
+
+Sou tecnólogo em Sistemas para Internet pelo Ifes, com conclusão em agosto de 2026, e curso Tecnologia em Análise e Desenvolvimento de Sistemas, com conclusão prevista para dezembro de 2027. Também sou bacharel em Direito e técnico em Eletrotécnica. Minha trajetória em gestão inclui liderança de equipes, planejamento, melhoria de processos e transformação digital.
+
+Uso IA para explorar requisitos, discutir decisões de arquitetura, investigar bugs e apoiar revisões de código, testes e documentação. Reviso as sugestões, valido o comportamento e assumo a responsabilidade pelas mudanças que integro e mantenho.
+
+## 📱 Custeria
+
+**Produto Android publicado na Google Play**
 
 Criei o Custeria para ajudar confeiteiros, produtores artesanais e pequenos negócios de alimentação a calcular custos, definir preços de venda e acompanhar a rentabilidade. Idealizei, desenvolvi, testei e publiquei o aplicativo como único desenvolvedor.
 
-Modelei a precificação por unidade e por quilograma, com conversão de medidas e modos Simples e Completo. Organizei o teste fechado, recrutei testadores externos e usei o feedback para ajustar a experiência antes do lançamento. O Custeria é um produto proprietário, com código-fonte mantido em repositório privado.
+- **Precificação.** Modelei o cálculo por unidade e por quilograma, com conversão de medidas e modos Simples e Completo.
+- **Teste fechado.** Recrutei testadores externos e usei o feedback para melhorar a experiência antes do lançamento.
+
+O Custeria é um produto proprietário, com código-fonte mantido em repositório privado.
 
 [Google Play](https://play.google.com/store/apps/details?id=com.dsjdev.custeria) · [Site do Custeria](https://custeria.dsjdev.com.br/) · [Estudo de caso](./docs/custeria.md)
 
-## Projetos de portfólio Android
+## 🚀 Projetos Android em destaque
 
-| Projeto | O que o código demonstra |
-| --- | --- |
-| [TechEvents](https://github.com/dierlisson/TechEvents) | App de eventos com Kotlin, XML e MVVM. Integra Room e Retrofit para recuperar dados locais em caso de falha de rede. Inclui testes de repositório, ViewModel e API simulada. |
-| [Pokédex App](https://github.com/dierlisson/PokedexApp) | Catálogo que integra a PokéAPI usando Compose, Hilt, Retrofit e Room. Inclui fallback local, testes unitários e testes de interface. |
-| [FinancApp](https://github.com/dierlisson/FinancApp) | Controle financeiro pessoal offline com Compose, Room e StateFlow. O painel reage a alterações nas transações e apresenta relatórios por categoria. |
-| [KanbanTaskApp](https://github.com/dierlisson/KanbanTaskApp) | Quadro Kanban com Compose, StateFlow e operações via API REST. Inclui testes de ViewModel e da interface do quadro. |
+### [TechEvents](https://github.com/dierlisson/TechEvents)
 
-[Desafios Android da Escola Nova Era Tech](https://github.com/dierlisson/Desafios-ENET) reúne exercícios de formação.
+Aplicativo para descoberta e gerenciamento de eventos de tecnologia, com Kotlin, layouts XML e MVVM.
 
-## Como trabalho
+- **Dados e conectividade.** Integra Room e Retrofit para recuperar dados locais em caso de falha de rede.
+- **Testes.** Cobre repositório, ViewModels e integração com uma API simulada.
 
-Uso IA para explorar requisitos, comparar alternativas de arquitetura, investigar bugs e apoiar a revisão de código, os testes e a documentação. Eu reviso as sugestões, valido o comportamento e assumo a responsabilidade pelo que integro e mantenho.
+### [Pokédex App](https://github.com/dierlisson/PokedexApp)
 
-Sou tecnólogo em Sistemas para Internet pelo Ifes, com conclusão em agosto de 2026, e curso Tecnologia em Análise e Desenvolvimento de Sistemas, com conclusão prevista para dezembro de 2027. Também sou bacharel em Direito e técnico em Eletrotécnica. Minha trajetória em gestão inclui liderança de equipes, planejamento, melhoria de processos e transformação digital.
+Catálogo Android com Jetpack Compose e integração à PokéAPI.
+
+- **Arquitetura e dados.** Usa Hilt para injeção de dependências, Retrofit para acesso à API e Room como fonte local quando a rede falha.
+- **Testes.** Inclui testes unitários e de interface.
+
+### [FinancApp](https://github.com/dierlisson/FinancApp)
+
+Aplicativo de controle financeiro pessoal offline, desenvolvido com Jetpack Compose.
+
+- **Painel reativo.** Usa Room e StateFlow para refletir as alterações nas transações.
+- **Relatórios.** Organiza as movimentações por categoria.
+
+### [KanbanTaskApp](https://github.com/dierlisson/KanbanTaskApp)
+
+Quadro Kanban para gerenciamento de tarefas em Jetpack Compose.
+
+- **Estado e integração.** Usa StateFlow para o estado da interface e uma API REST para as operações com tarefas.
+- **Testes.** Inclui testes de ViewModel e da interface do quadro.
